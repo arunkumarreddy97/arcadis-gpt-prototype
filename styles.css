@@ -52,7 +52,7 @@ a:hover { text-decoration: underline; }
 .sidebar .brand { display: flex; align-items: center; gap: 10px; padding: 4px 6px 8px; font: 600 16px/24px var(--font); }
 .sidebar .brand .icon-btn { margin-left: auto; }
 .sb-search { display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 10px; border: 1px solid var(--gray-200); border-radius: var(--radius-8); background: #fff; color: var(--gray-500); font: var(--body-14); width: 100%; }
-.sb-search kbd { margin-left: auto; font: var(--caption-12); color: var(--gray-400); }
+.sb-search kbd { margin-left: auto; font: var(--caption-12); color: var(--gray-500); }
 .nav-item { display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: var(--radius-8); color: var(--gray-700); font: var(--label-14); width: 100%; text-align: left; }
 .nav-item:hover { background: var(--gray-100); }
 .nav-item.active { background: var(--orange-50); color: var(--orange-700); }
